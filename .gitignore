@@ -22,3 +22,27 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# The Gradle wrapper jar must be committed despite the *.jar rule above
+!gradle/wrapper/gradle-wrapper.jar
+
+# Build output and IDE files
+.gradle/
+build/
+bin/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Loop traces written by the agent at runtime
+logs/
+*.jsonl
+
+# Private working notes
+notes/
+
+# Never commit credentials
+.env
+.env.*
