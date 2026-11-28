@@ -44,7 +44,7 @@ If you save the key as a Windows user environment variable instead, open a new t
 | `DLQ_AGENT_API_KEY` | Yes | Your API key |
 | `AGENT_MODEL` | No | Model id. Default `claude-opus-5-5` |
 
-**Cost:** this version hasn't been run against the API yet. One run of the .NET version used 6,052 input and 1,768 output tokens, about $0.06 at $4 / $20 per million tokens. Check current pricing. Your token counts will vary.
+**Cost:** one run used 5,619 input and 1,750 output tokens, about $0.06 at $4 / $20 per million tokens. Check current pricing. Your token counts will vary.
 
 ## Test it
 
